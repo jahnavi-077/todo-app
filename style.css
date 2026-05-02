@@ -1,0 +1,52 @@
+.content{
+    display: flex;
+}
+
+/* .form{
+    display: flex;
+} */
+
+
+
+.newbtn{
+
+}
+
+.newtask{
+    display: flex;
+    visibility: hidden;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.list{
+    width: 300px;
+}
+
+.ul{
+    
+    /* list-style: disc;
+    padding-left: 20px */
+
+}
+
+li {
+    cursor: default;
+    background-color: red;
+    display: flex;
+    justify-content: space-between;
+    /* width: 100%; */
+}
+
+/* li::before{
+    content: "• ";
+} */
+
+
+.taskin{
+    /* display: none; */
+}
+
+/* .addbtn{
+    display: none;
+} */ 
