@@ -1,14 +1,39 @@
-.content{
-    display: flex;
+* {
+    box-sizing: border-box;
+  }
+
+body{
+    background-color: rgb(174, 232, 255);
+    
 }
 
-/* .form{
-    display: flex;
-} */
+.header{
+    width: 100%;
+    text-align: center;
+    font-family:cursive;
+    text-decoration: underline;
+   
+}
 
+
+.content{
+   
+    display: flex;
+    background-color: blanchedalmond;
+    width: 90%;
+    max-width: 600px;
+    height: 500px;
+    border: solid 3px rgb(252, 138, 157);
+    border-radius: 50px;
+    padding: 50px 80px;
+    margin: 40px auto 0 auto;
+}
 
 
 .newbtn{
+    background-color: rgb(125, 241, 115);
+    border-radius: 5px;
+    font-size: large;
 
 }
 
@@ -19,34 +44,59 @@
     margin-top: 5px;
 }
 
+
+.taskin{
+    font-size: medium;
+    width: 100%;
+    max-width: 300px;
+}
+
+.addbtn{
+    background-color:  rgb(125, 241, 115);
+    border-radius: 5px;
+    font-size: large;
+
+} 
+
 .list{
     width: 300px;
 }
 
 .ul{
     
-    /* list-style: disc;
-    padding-left: 20px */
 
 }
 
 li {
     cursor: default;
-    background-color: red;
     display: flex;
     justify-content: space-between;
-    /* width: 100%; */
+    align-items: center;
+    flex-wrap: nowrap;
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
 }
 
-/* li::before{
-    content: "• ";
-} */
+.delbtn{
+    background-color: rgb(255, 80, 80);
+    font-size: medium;
+    border-radius: 5px;
+    margin-bottom: 5px;
 
-
-.taskin{
-    /* display: none; */
 }
 
-/* .addbtn{
-    display: none;
-} */ 
+@media (max-width: 600px) {
+    .content {
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    li {
+        flex-wrap: wrap;
+    }
+
+    .delbtn{
+        margin-top: 5px;
+    }
+  }
